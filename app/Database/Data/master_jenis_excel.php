@@ -1,0 +1,31 @@
+<?php
+
+// Data Master Jenis Naskah Dinas (26 Jenis Resmi dari MODEL BUKU AGENDA 2026-3.xlsx)
+return [
+    ['Arahan', 'Pengaturan', 'Peraturan perundang-undangan', 'Pengaturan', 'Nomor [nomor] Tahun [tahun]'],
+    ['Arahan', 'Pengaturan', 'Instruksi', 'Pengaturan', 'Nomor [nomor] Tahun [tahun]'],
+    ['Arahan', 'Pengaturan', 'Surat Edaran', 'Pengaturan', 'Nomor [nomor] Tahun [tahun]'],
+    ['Arahan', 'Pengaturan', 'SOP Administrasi Pemerintahan', 'Pengaturan', 'Nomor [nomor] Tahun [tahun]'],
+    ['Arahan', 'Penetapan', 'Keputusan', 'Penetapan', 'Kode Unit/Nomor Urut/Kode Klasifikasi/Tahun'],
+    ['Arahan', 'Penugasan', 'Surat Perintah', 'Penugasan', 'Kode Unit/Kode Klasifikasi/Nomor Urut'],
+    ['Korespondensi', 'Internal', 'Nota Dinas', 'Korespondensi Internal', 'Kode Unit/Kode Klasifikasi/Nomor/Tahun'],
+    ['Korespondensi', 'Internal', 'Memorandum', 'Korespondensi Internal', 'Kode Unit/Kode Klasifikasi/Nomor/Tahun'],
+    ['Korespondensi', 'Internal', 'Disposisi', 'Internal - perlu verifikasi pola nomor', 'Diisi sesuai ketentuan pengendalian/disposisi'],
+    ['Korespondensi', 'Internal', 'Surat Undangan Internal', 'Korespondensi Internal', 'Kode Unit/Kode Klasifikasi/Nomor/Tahun'],
+    ['Korespondensi', 'Eksternal', 'Surat Dinas', 'Korespondensi Eksternal', 'Kode Unit/Kategori Keamanan/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Pedoman', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Surat Perjanjian', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Surat Kuasa', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Berita Acara', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Surat Keterangan', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Piagam Penghargaan', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Surat Tanda Tamat Pelatihan', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Notula', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Kartu Undangan', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Siaran Pers', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Surat Pengantar', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Pengumuman', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Laporan', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Telaah Staf', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+    ['Khusus', 'Khusus', 'Sertifikat', 'Khusus', 'Kode Unit/Kode Klasifikasi/Nomor Urut/Tahun'],
+];
