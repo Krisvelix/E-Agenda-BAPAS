@@ -1,0 +1,46 @@
+/* ==========================================================================
+   Print Stylesheet A4 Landscape — Buku Agenda Resmi Bapas Bandar Lampung
+   100% Offline (Tanpa library PDF online)
+   ========================================================================== */
+@page {
+  size: A4 landscape;
+  margin: 10mm;
+}
+
+@media print {
+  html, body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    font-size: 12px !important;
+  }
+  .top-header,
+  .sub-header,
+  .app-footer,
+  .no-print,
+  .toast-stack,
+  .modal-backdrop {
+    display: none !important;
+  }
+  .main-container {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .print-sheet {
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+  .print-sheet-body {
+    padding: 0.75rem 0.5rem !important;
+  }
+  .print-tapis-ribbon {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  .print-table th {
+    background: #F1F5F9 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
